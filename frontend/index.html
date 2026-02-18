@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgendaPro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="celestial-container">
+      <div class="celestial"></div>
+      <button class="theme-toggle">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>AgendaPro</h1>
+    
+    <form id="agendamentoForm">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="date" id="data" required>
+      <input type="time" id="hora" required>
+      <select id="servico" required>
+        <option value="">Escolha um serviço</option>
+        <option value="Corte de Cabelo">Corte de Cabelo</option>
+        <option value="Barba">Barba</option>
+        <option value="Manicure">Manicure</option>
+      </select>
+      <button type="submit">Agendar</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Hora</th>
+          <th>Nome</th>
+          <th>Serviço</th>
+        </tr>
+      </thead>
+      <tbody id="agendamentosTable">
+        <!-- Agendamentos carregados do backend -->
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
